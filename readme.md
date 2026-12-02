@@ -16,7 +16,7 @@ Vectorial is a library that brings append features to be able to append values t
 
 ## Install from Arduino's Library Manager
 
-This library is not in the Library Manager yet, although this description will be updated when it is.
+The library already is in the library manager (and was for a while - just forgot to update this) so that works too.
 
 # Documentation
 
