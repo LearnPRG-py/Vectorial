@@ -4,7 +4,7 @@
 
 #### **Note:** This library uses a fixed-size circular buffer and does not allocate dynamic memory.
 
-Vectorial is a library that brings append features to be able to append values to a list. This library creates a new struct Vector, which uses a list as a rotating buffer, which automatically can overwrite old entries if the list is full. The library can be very applicable to aspects such as data storage, PIDs, etc.
+Vectorial is a library that brings append features to be able to append values to a list. This library creates a new struct Vector, which uses a list as a rotating buffer, which automatically can overwrite old entries if the list is full. The library can be very applicable to aspects such as data storage, PIDs, etc. Additionally this library focusses on adding GNC functionality (in progress and partially done).
 
 # Installation
 
